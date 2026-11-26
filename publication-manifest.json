@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 4619,
+      "sha256": "34d1931fa9160f1b80afb1ce8428f204e0e567247896d9e29f0eed1032b9ca3e"
+    },
+    {
+      "file": "reader.css",
+      "bytes": 24341,
+      "sha256": "600d7253a6dd2e4594ba676ea4b02e46208b81f268b9cba9cccdc9f7c7c8b919"
+    },
+    {
+      "file": "data.js",
+      "bytes": 186061,
+      "sha256": "3b859a954b8a999afa7217f861d7611660a34455e035240df81a7050bcedbf5f"
+    },
+    {
+      "file": "lessons.js",
+      "bytes": 187420,
+      "sha256": "6f6c9599b3f7d7528ae95dc1d816f167d2e6971019a0b92c810b99eff74fe796"
+    },
+    {
+      "file": "labs.js",
+      "bytes": 24993,
+      "sha256": "9d24f0af509eb15c488187786241a474590672db1938198c6b5318eb0ef24c00"
+    },
+    {
+      "file": "problem-notes.js",
+      "bytes": 263425,
+      "sha256": "e3b828bea12e384c5c79d82291e2fb39f7ad050f75278af9ba7d4929fdd110fe"
+    },
+    {
+      "file": "verification.js",
+      "bytes": 104306,
+      "sha256": "b4218458971c18641bd9215e1d3583e2e67c799e70cba12d64c4f9de8d819473"
+    },
+    {
+      "file": "app.js",
+      "bytes": 18113,
+      "sha256": "0e769a575f15d628daf3f2e5e1b8686d45d2fe05b04706531a7e9530218cb263"
+    },
+    {
+      "file": "benchmark.html",
+      "bytes": 8483,
+      "sha256": "7b366346d54975efc50b1315da98d9f28fc7ebe085676cc5dc4d132ac34d69c1"
+    }
+  ],
+  "total_bytes": 821761,
+  "publication_scope": "Learning articles, original Kotlin snapshots, author attribution, validation examples, shared UI. No .git, source repository, study logs, Python tools or skills."
+}
