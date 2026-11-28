@@ -2,13 +2,33 @@
   "files": [
     {
       "file": "index.html",
-      "bytes": 4619,
-      "sha256": "34d1931fa9160f1b80afb1ce8428f204e0e567247896d9e29f0eed1032b9ca3e"
+      "bytes": 5091,
+      "sha256": "fb9553699be8e9e8c85b1fc020a67308ed5741fe9bbe266e0576114fd477d6de"
     },
     {
       "file": "reader.css",
       "bytes": 24341,
       "sha256": "600d7253a6dd2e4594ba676ea4b02e46208b81f268b9cba9cccdc9f7c7c8b919"
+    },
+    {
+      "file": "bank.css",
+      "bytes": 8077,
+      "sha256": "8b62bb1dc22f23b5a6c9d6ea7f0b9e9e8786e0a36e8512bd8091c7ee643227c4"
+    },
+    {
+      "file": "bank-data.js",
+      "bytes": 248839,
+      "sha256": "b2cc4b2e24fa7f1ce6c2a727e03f64a4463aa7585337b1674bd9e69358309c16"
+    },
+    {
+      "file": "bank-core.js",
+      "bytes": 2523,
+      "sha256": "ff519d6c605f9f7d1ccb1422da04cf5cb50ec5370346585cee76eb92bb3596aa"
+    },
+    {
+      "file": "bank.js",
+      "bytes": 17723,
+      "sha256": "2f7fdc77ddb02132f5c782b7128c7e76f0ba5a4dc026ca680410fa9dfff64954"
     },
     {
       "file": "data.js",
@@ -37,15 +57,30 @@
     },
     {
       "file": "app.js",
-      "bytes": 18113,
-      "sha256": "0e769a575f15d628daf3f2e5e1b8686d45d2fe05b04706531a7e9530218cb263"
+      "bytes": 18660,
+      "sha256": "2d1894b43e06984dd40ef1f6978a220d9cd38ea69de30f27ffe928ae44881a96"
     },
     {
       "file": "benchmark.html",
       "bytes": 8483,
       "sha256": "7b366346d54975efc50b1315da98d9f28fc7ebe085676cc5dc4d132ac34d69c1"
+    },
+    {
+      "file": "assets/football.svg",
+      "bytes": 3238,
+      "sha256": "52471c703b0e0c88c386be97d17eac544c0a98fe40e2c84ba4086a3343c7cd39"
+    },
+    {
+      "file": "assets/TWEMOJI-LICENSE",
+      "bytes": 18524,
+      "sha256": "8ae9438818c26e4873b91d8c6ad620526c011e27e125677f13031eda903f007c"
+    },
+    {
+      "file": "assets/NOTICE",
+      "bytes": 362,
+      "sha256": "838d60c9acb87d4c17177dcfe61c092c9e9961ba523d13b15be65479531ed337"
     }
   ],
-  "total_bytes": 821761,
+  "total_bytes": 1122066,
   "publication_scope": "Learning articles, original Kotlin snapshots, author attribution, validation examples, shared UI. No .git, source repository, study logs, Python tools or skills."
 }
