@@ -24,3 +24,24 @@
 .bank-ball img{display:block;width:100%;height:100%;user-select:none;pointer-events:none}
 .bank-mode-help{margin:0;align-self:center;font-size:12px;line-height:1.8;color:var(--muted)}
 .bank-check:has(input:disabled){opacity:.5}
+/* Keep archive and bank screens aligned with the concept reader's open surface. */
+.archive-page,.bank-page{width:100%;max-width:1040px;margin:0 auto;min-width:0}
+.archive-page h1,.bank-page h1{font-size:38px;letter-spacing:-1.6px;line-height:1.4;color:#19233b;margin:0 0 22px}
+.archive-page #archive-summary,.bank-intro{font-size:17px;line-height:1.9;color:#5b6476;max-width:740px;margin:0 0 32px}
+.archive-page .filters{padding:24px;background:#f7f9fd;border:1px solid #dfe6f2;border-radius:7px;margin:0 0 22px;gap:10px}
+.archive-page .filter-chips{margin:0 0 12px}
+.archive-page .archive-toolbar{padding:16px 0;border-bottom:1px solid var(--line)}
+.archive-page #result-count{padding:20px 0 8px}
+.archive-page .problem{padding:18px 12px;min-height:68px}
+.bank-stats{gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:30px 0}
+.bank-stat{border:0;background:transparent;padding:18px 22px;min-width:0}
+.bank-stat:first-child{padding-left:0}.bank-stat+.bank-stat{border-left:1px solid var(--line)}
+.bank-member{background:#f5f7fc;border-left:3px solid #3462b4;padding:20px 23px;margin:30px 0}
+.bank-form{background:#f7f9fd;border-color:#dfe6f2;padding:24px;margin:28px 0}
+.bank-table-wrap{border:0;border-top:2px solid #263f69;border-radius:0}
+.bank-table th{background:#f5f7fa}.bank-table td{border-bottom:1px solid var(--line)}
+.bank-pick{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:22px 12px}
+.bank-empty{background:#f7f9fd;border:1px solid #dfe6f2}
+@media(max-width:1150px){.archive-page,.bank-page{max-width:740px}.archive-page h1,.bank-page h1{font-size:34px}}
+@media(max-width:760px){.archive-page h1,.bank-page h1{font-size:30px;letter-spacing:-1px}.archive-page #archive-summary,.bank-intro{font-size:16px;margin-bottom:25px}.archive-page .filters{padding:16px}.archive-page .problem{padding:16px 8px}.bank-form{padding:18px}.bank-stat{padding:14px 12px}.bank-stat b{font-size:21px}.bank-member{padding:18px}.bank-pick{padding:18px 8px}}
+.bank-results-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:38px;margin:12px 0 4px}.bank-results-toolbar .bank-notice{margin:0}.bank-show-toggle{margin-left:auto;white-space:nowrap}.bank-draw-toolbar{justify-content:flex-start;gap:16px}@media(max-width:760px){.bank-results-toolbar{align-items:flex-start}.bank-draw-toolbar p{flex-basis:100%}}

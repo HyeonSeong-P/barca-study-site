@@ -2,8 +2,8 @@
   "files": [
     {
       "file": "index.html",
-      "bytes": 5091,
-      "sha256": "fb9553699be8e9e8c85b1fc020a67308ed5741fe9bbe266e0576114fd477d6de"
+      "bytes": 5140,
+      "sha256": "9948e8b691a4728e6f7012fc7429324459c3512663b4120395bd3a022ffad374"
     },
     {
       "file": "reader.css",
@@ -12,8 +12,8 @@
     },
     {
       "file": "bank.css",
-      "bytes": 8077,
-      "sha256": "8b62bb1dc22f23b5a6c9d6ea7f0b9e9e8786e0a36e8512bd8091c7ee643227c4"
+      "bytes": 10468,
+      "sha256": "0ff68d71cfaccde608e8b6b821924a87953869ae98c74fa5f52ec2599a7ece62"
     },
     {
       "file": "bank-data.js",
@@ -27,8 +27,8 @@
     },
     {
       "file": "bank.js",
-      "bytes": 17723,
-      "sha256": "2f7fdc77ddb02132f5c782b7128c7e76f0ba5a4dc026ca680410fa9dfff64954"
+      "bytes": 17822,
+      "sha256": "6a4124beb09fe2c78ebc91aedeb9f513131d334283f30642a1e9d6235874d767"
     },
     {
       "file": "data.js",
@@ -81,6 +81,6 @@
       "sha256": "838d60c9acb87d4c17177dcfe61c092c9e9961ba523d13b15be65479531ed337"
     }
   ],
-  "total_bytes": 1122066,
+  "total_bytes": 1124605,
   "publication_scope": "Learning articles, original Kotlin snapshots, author attribution, validation examples, shared UI. No .git, source repository, study logs, Python tools or skills."
 }
